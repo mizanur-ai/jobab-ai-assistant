@@ -29,7 +29,7 @@ It is running today in a live online grocery store.
 
 ### What a customer sees
 
-<img src="images/chat.jpg" align="right" width="270" alt="Sample chat with Jobab">
+<img src="images/chat.png" align="right" width="270" alt="Sample chat with Jobab">
 
 1. **Asks.** "Is honey in stock? How much?"
 2. **Gets a real answer**, taken from the store at that moment.
@@ -43,7 +43,7 @@ The team gets a Telegram alert at once and calls to confirm. If the customer wan
 
 ### Highlights
 
-| | |
+| Feature | What it does |
 |---|---|
 | 💰 **Prices from the store, never invented** | Prices, stock and delivery charges come from live store data |
 | 🛒 **Takes the order** | Creates a WooCommerce order, and adds later items to the same one |
