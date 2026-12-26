@@ -17,9 +17,9 @@
 
 <h2 id="english">What it is</h2>
 
-Jobab is a WordPress plugin I built for online stores in Bangladesh. A customer asks a question in Bangla, English or Banglish. Jobab reads the store's own data and answers with the current price, stock and delivery charge. When the customer agrees to the bill, it places the order in WooCommerce.
+Jobab is a WordPress plugin I built for online stores in Bangladesh. A customer asks a question on the store's website or on Facebook Messenger, in Bangla, English or Banglish. Jobab reads the store's own data and answers with the current price, stock and delivery charge. When the customer agrees to the bill, it places the order in WooCommerce.
 
-It is running today in a live online grocery store.
+It is running today in a live online grocery store, on the website and on Facebook Messenger. It handles the whole sale on its own, from the first question to the order. A person only phones the customer to confirm.
 
 ### The problem it solves
 
@@ -31,7 +31,7 @@ It is running today in a live online grocery store.
 
 <img src="images/chat.png" align="right" width="270" alt="Sample chat with Jobab">
 
-1. **Asks.** "Is honey in stock? How much?"
+1. **Asks** on the website or in Messenger. "Is honey in stock? How much?"
 2. **Gets a real answer**, taken from the store at that moment.
 3. **Sees the full bill**, with the delivery charge for their district.
 4. **Says yes**, and the order is created with cash on delivery.
@@ -64,7 +64,8 @@ The team gets a Telegram alert at once and calls to confirm. If the customer wan
 |---|---|
 | Website chat | ✅ Live |
 | Telegram alerts for the team | ✅ Live |
-| Facebook Messenger and comments | 🟡 Built, waiting for Meta's review |
+| Facebook Messenger | ✅ Live (approved by Meta) |
+| Replies to Facebook post comments | ✅ Live |
 | WhatsApp | 🟡 Built, not switched on yet |
 
 About 400 automated tests cover the plugin.
@@ -77,9 +78,9 @@ The code is private, so this page shows the product only. **Want something like 
 
 <h2 id="bangla">বাংলায়</h2>
 
-**জবাব** একটা WordPress প্লাগইন, যেটা আমি বাংলাদেশের অনলাইন দোকানের জন্য বানিয়েছি। কাস্টমার বাংলা, ইংরেজি বা Banglish-এ প্রশ্ন করেন। জবাব দোকানের নিজের তথ্য দেখে এখনকার দাম, স্টক আর ডেলিভারি চার্জ জানায়। কাস্টমার বিলে রাজি হলে WooCommerce-এ অর্ডার তৈরি করে দেয়।
+**জবাব** একটা WordPress প্লাগইন, যেটা আমি বাংলাদেশের অনলাইন দোকানের জন্য বানিয়েছি। কাস্টমার দোকানের ওয়েবসাইটে বা Facebook Messenger-এ বাংলা, ইংরেজি বা Banglish-এ প্রশ্ন করেন। জবাব দোকানের নিজের তথ্য দেখে এখনকার দাম, স্টক আর ডেলিভারি চার্জ জানায়। কাস্টমার বিলে রাজি হলে WooCommerce-এ অর্ডার তৈরি করে দেয়।
 
-এখন এটা একটা চালু অনলাইন মুদি দোকানে কাজ করছে।
+এখন এটা একটা চালু অনলাইন মুদি দোকানে ওয়েবসাইট আর Facebook Messenger দুই জায়গাতেই কাজ করছে। প্রথম প্রশ্ন থেকে অর্ডার পর্যন্ত পুরো কাজ নিজেই করে। মানুষ শুধু ফোন করে অর্ডার নিশ্চিত করেন।
 
 ### কোন সমস্যার সমাধান
 
@@ -89,7 +90,7 @@ The code is private, so this page shows the product only. **Want something like 
 
 ### কীভাবে কাজ করে
 
-1. কাস্টমার ওয়েবসাইটের chat-এ প্রশ্ন করেন।
+1. কাস্টমার ওয়েবসাইটের chat-এ বা Facebook Messenger-এ প্রশ্ন করেন।
 2. জবাব দোকানের আসল দাম আর স্টক দেখে উত্তর দেয়।
 3. জেলা অনুযায়ী ডেলিভারি চার্জসহ পুরো বিল দেখায়।
 4. কাস্টমার "হ্যাঁ" বললে ক্যাশ অন ডেলিভারিতে অর্ডার তৈরি হয়।
@@ -107,7 +108,7 @@ The code is private, so this page shows the product only. **Want something like 
 
 ### এখনকার অবস্থা
 
-ওয়েবসাইটের chat আর টিমের Telegram বার্তা চালু আছে। Messenger আর Facebook comment-এর উত্তর তৈরি, Meta-র অনুমোদনের অপেক্ষায়। WhatsApp তৈরি, এখনো চালু করা হয়নি।
+ওয়েবসাইটের chat, Facebook Messenger, Facebook post-এর comment-এর উত্তর আর টিমের Telegram বার্তা চালু আছে। Messenger-এর জন্য Meta-র অনুমোদন পাওয়া গেছে। WhatsApp তৈরি, এখনো চালু করা হয়নি।
 
 সোর্স কোড private, এখানে শুধু পরিচিতি। নিজের দোকানের জন্য এমন কিছু চাইলে [mizanurai.com](https://mizanurai.com)-এ যোগাযোগ করুন।
 
